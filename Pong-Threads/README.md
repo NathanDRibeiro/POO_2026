@@ -63,4 +63,4 @@ compartilhado é protegido com `lock` e a tela é atualizada com `BeginInvoke`.
 
 ## Integrantes
 
-- (preencher)
+- Nathan Dias / Pietro Duarte
