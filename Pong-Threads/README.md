@@ -6,16 +6,15 @@ e programação concorrente com threads.
 ## Requisitos
 
 - Windows 10 ou 11
-- [SDK do .NET 8](https://dotnet.microsoft.com/download/dotnet/8.0) ou Visual Studio 2022
-  com a carga de trabalho "Desenvolvimento para desktop com .NET"
+- [SDK do .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0) e Visual Studio com a carga de trabalho "Desenvolvimento para desktop com .NET"
 
 ## Como executar
 
 Pelo terminal:
 
 ```bash
-git clone <URL-DO-REPOSITORIO>
-cd <PASTA-DO-REPOSITORIO>
+git clone https://github.com/NathanDRibeiro/POO_2026.git
+cd POO_2026/Pong-Threads
 dotnet run --project PongThreads
 ```
 
